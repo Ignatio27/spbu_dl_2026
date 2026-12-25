@@ -9,7 +9,7 @@ scipy
 torch
 torchmetrics
 torchvision
-transformers
+transformers>=4.50,<5
 tqdm
 wandb
 
@@ -17,3 +17,6 @@ black
 isort
 mypy
 pylint
+accelerate
+pyarrow
+nbclient
